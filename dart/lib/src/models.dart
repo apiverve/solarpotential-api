@@ -60,6 +60,14 @@ class SolarpotentialData {
   SolarpotentialDataUsablehours? usableHours;
   String? bestDirection;
   num? cloudFactor;
+  String? cloudFactorSource;
+  num? daylightHours;
+  num? peakSunHours;
+  num? annualIrradianceKWhPerM2;
+  List<num>? monthlyPeakSunHours;
+  num? estimatedYieldKWhPerKWp;
+  num? optimalTiltDegrees;
+  String? irradianceSource;
   String? disclaimer;
 
   SolarpotentialData({
@@ -67,6 +75,14 @@ class SolarpotentialData {
     this.usableHours,
     this.bestDirection,
     this.cloudFactor,
+    this.cloudFactorSource,
+    this.daylightHours,
+    this.peakSunHours,
+    this.annualIrradianceKWhPerM2,
+    this.monthlyPeakSunHours,
+    this.estimatedYieldKWhPerKWp,
+    this.optimalTiltDegrees,
+    this.irradianceSource,
     this.disclaimer,
   });
 
@@ -75,6 +91,14 @@ class SolarpotentialData {
       usableHours: json['usableHours'] != null ? SolarpotentialDataUsablehours.fromJson(json['usableHours']) : null,
       bestDirection: json['bestDirection'],
       cloudFactor: json['cloudFactor'],
+      cloudFactorSource: json['cloudFactorSource'],
+      daylightHours: json['daylightHours'],
+      peakSunHours: json['peakSunHours'],
+      annualIrradianceKWhPerM2: json['annualIrradianceKWhPerM2'],
+      monthlyPeakSunHours: (json['monthlyPeakSunHours'] as List?)?.cast<num>(),
+      estimatedYieldKWhPerKWp: json['estimatedYieldKWhPerKWp'],
+      optimalTiltDegrees: json['optimalTiltDegrees'],
+      irradianceSource: json['irradianceSource'],
       disclaimer: json['disclaimer'],
     );
 }

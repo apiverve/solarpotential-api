@@ -1,6 +1,6 @@
 name: apiverve_solarpotential
 description: "Solar Potential calculates solar energy potential for any latitude and longitude coordinates. It returns average daily usable sunlight hours and optimal panel orientation, with paid plans adding yearly totals and cloud factors."
-version: 1.2.7
+version: 1.2.8
 homepage: https://apiverve.com/marketplace/solarpotential?utm_source=dart&utm_medium=referral&utm_content=homepage
 repository: https://github.com/apiverve/solarpotential-api/tree/main/dart
 
