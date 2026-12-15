@@ -129,10 +129,31 @@ async function makeRequest() {
     "usableHours": {
       "avgDailyUsableSunlightHours": 12.19,
       "yearlyUsableSunlightHoursRaw": 4448,
-      "adjustedYearlyUsableSunlightHours": 1557
+      "adjustedYearlyUsableSunlightHours": 1728
     },
     "bestDirection": "South",
-    "cloudFactor": 0.35,
+    "cloudFactor": 0.39,
+    "cloudFactorSource": "NASA POWER",
+    "daylightHours": 12.19,
+    "peakSunHours": 4.74,
+    "annualIrradianceKWhPerM2": 1728,
+    "monthlyPeakSunHours": [
+      2.45,
+      3.36,
+      4.62,
+      5.99,
+      6.71,
+      7.28,
+      6.54,
+      5.82,
+      5.12,
+      3.95,
+      2.81,
+      2.13
+    ],
+    "estimatedYieldKWhPerKWp": 1383,
+    "optimalTiltDegrees": 32,
+    "irradianceSource": "NASA POWER",
     "disclaimer": "This is a rough estimate based on coordinates and general climate patterns. For precise solar potential, consider local weather patterns, obstructions, and professional assessments."
   }
 }

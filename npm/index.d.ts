@@ -25,11 +25,19 @@ declare module '@apiverve/solarpotential' {
 
 
   interface SolarPotentialData {
-      coordinates:   Coordinates;
-      usableHours:   UsableHours;
-      bestDirection: null | string;
-      cloudFactor:   number | null;
-      disclaimer:    null | string;
+      coordinates:              Coordinates;
+      usableHours:              UsableHours;
+      bestDirection:            null | string;
+      cloudFactor:              number | null;
+      cloudFactorSource:        null | string;
+      daylightHours:            number | null;
+      peakSunHours:             number | null;
+      annualIrradianceKWhPerM2: number | null;
+      monthlyPeakSunHours:      (number | null)[];
+      estimatedYieldKWhPerKWp:  number | null;
+      optimalTiltDegrees:       number | null;
+      irradianceSource:         null | string;
+      disclaimer:               null | string;
   }
   
   interface Coordinates {
