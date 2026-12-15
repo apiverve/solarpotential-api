@@ -44,6 +44,30 @@ namespace APIVerve.API.SolarPotential
         [JsonProperty("cloudFactor")]
         public double? CloudFactor { get; set; }
 
+        [JsonProperty("cloudFactorSource")]
+        public string CloudFactorSource { get; set; }
+
+        [JsonProperty("daylightHours")]
+        public double? DaylightHours { get; set; }
+
+        [JsonProperty("peakSunHours")]
+        public double? PeakSunHours { get; set; }
+
+        [JsonProperty("annualIrradianceKWhPerM2")]
+        public long? AnnualIrradianceKWhPerM2 { get; set; }
+
+        [JsonProperty("monthlyPeakSunHours")]
+        public double?[] MonthlyPeakSunHours { get; set; }
+
+        [JsonProperty("estimatedYieldKWhPerKWp")]
+        public long? EstimatedYieldKWhPerKWp { get; set; }
+
+        [JsonProperty("optimalTiltDegrees")]
+        public long? OptimalTiltDegrees { get; set; }
+
+        [JsonProperty("irradianceSource")]
+        public string IrradianceSource { get; set; }
+
         [JsonProperty("disclaimer")]
         public string Disclaimer { get; set; }
     }
